@@ -1,0 +1,32 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Dependencias
+node_modules/
+
+# Logs
+*.log
+
+# Variables sensibles
+.env
+
+# Caché
+.cache/
+
+# Archivos temporales
+tmp/
+temp/
+
+# Archivos compilados
+dist/
+build/
