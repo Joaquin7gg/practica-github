@@ -22,6 +22,7 @@ Repositorio creado para la práctica de Git y GitHub: repositorio local y remoto
 
 \- `hp05.html` a `hp07.html`: nuevos libros
 
+- `index.html`: índice con enlaces a todos los libros
 
 
 \## Comandos principales utilizados
